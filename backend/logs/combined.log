@@ -1,0 +1,92 @@
+{"level":"error","message":"Unable to connect to the database:","name":"SequelizeConnectionRefusedError","original":{"code":"ECONNREFUSED","fatal":true},"parent":{"code":"ECONNREFUSED","fatal":true},"stack":"SequelizeConnectionRefusedError\n    at ConnectionManager.connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:92:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ConnectionManager._connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-02-19T12:32:40.869Z"}
+{"level":"error","message":"Unable to connect to the database:","name":"SequelizeConnectionRefusedError","original":{"code":"ECONNREFUSED","fatal":true},"parent":{"code":"ECONNREFUSED","fatal":true},"stack":"SequelizeConnectionRefusedError\n    at ConnectionManager.connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:92:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ConnectionManager._connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-02-19T12:33:21.896Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:42:12.339Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:42:12.342Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T12:42:13.474Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:45:52.441Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:45:52.443Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:45:52.549Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:45:52.552Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T12:45:53.300Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:48:45.728Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:48:45.731Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T12:48:46.458Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:50:50.667Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:50:50.670Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:54:34.826Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:54:34.829Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T12:54:35.606Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:57:17.006Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:57:17.008Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:58:29.414Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T12:58:29.417Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:00:48.408Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:00:48.411Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T13:00:49.150Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:02:36.319Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:02:36.322Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:19:12.687Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:19:12.690Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:22:05.742Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:22:05.745Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T13:22:06.573Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:22:19.608Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:22:19.611Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:40:18.854Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T13:40:18.857Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T13:40:19.695Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T15:42:07.330Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T15:42:07.332Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T17:12:24.887Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-19T17:12:24.891Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-19T17:12:25.583Z"}
+{"level":"error","message":"Unable to connect to the database:","name":"SequelizeConnectionRefusedError","original":{"code":"ECONNREFUSED","fatal":true},"parent":{"code":"ECONNREFUSED","fatal":true},"stack":"SequelizeConnectionRefusedError\n    at ConnectionManager.connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:92:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ConnectionManager._connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-02-20T05:48:32.022Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:00:00.592Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:00:00.597Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-20T06:00:01.576Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:19:24.268Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:19:35.941Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:19:38.353Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:19:40.149Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:19:41.480Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:27:40.947Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:27:40.950Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:31:15.207Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:32:32.709Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:32:37.884Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:32:40.718Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:32:42.188Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:32:43.135Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:33:04.018Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:33:04.021Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-20T06:33:04.922Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:33:34.955Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:33:41.355Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:34:42.122Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:36:02.467Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:36:08.004Z"}
+{"level":"warn","message":"Failed login attempt for email: admin@example.com","timestamp":"2026-02-20T06:37:48.412Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:42:32.990Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:46:48.343Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:46:48.345Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:51:02.950Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T06:51:02.956Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-20T06:51:03.860Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:44:41.509Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:44:41.513Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:46:20.505Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:46:20.507Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-20T14:46:21.455Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:49:12.237Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:49:12.240Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:50:38.061Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:50:38.064Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-20T14:50:38.993Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:51:55.335Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-02-20T14:51:55.338Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-20T14:51:56.321Z"}
+{"level":"error","message":"Unable to connect to the database:","name":"SequelizeConnectionRefusedError","original":{"code":"ECONNREFUSED","fatal":true},"parent":{"code":"ECONNREFUSED","fatal":true},"stack":"SequelizeConnectionRefusedError\n    at ConnectionManager.connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:92:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ConnectionManager._connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-02-24T17:45:38.640Z"}
+{"level":"error","message":"Unable to connect to the database:","name":"SequelizeConnectionRefusedError","original":{"code":"ECONNREFUSED","fatal":true},"parent":{"code":"ECONNREFUSED","fatal":true},"stack":"SequelizeConnectionRefusedError\n    at ConnectionManager.connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:92:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ConnectionManager._connect (D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async D:\\wifi-selling-software\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-03-20T10:08:12.074Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-03-20T10:08:58.232Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-03-20T10:08:58.238Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-03-20T10:08:59.196Z"}

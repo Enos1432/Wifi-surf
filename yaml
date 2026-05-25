@@ -1,0 +1,76 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: wifi_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: wifi_selling_db
+      MYSQL_USER: wifi_user
+      MYSQL_PASSWORD: wifi_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    networks:
+      - wifi_network
+
+  redis:
+    image: redis:7-alpine
+    container_name: wifi_redis
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - wifi_network
+
+  backend:
+    build: ./backend
+    container_name: wifi_backend
+    restart: always
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mysql
+      - redis
+    environment:
+      DB_HOST: mysql
+      DB_USER: wifi_user
+      DB_PASSWORD: wifi_password
+      DB_NAME: wifi_selling_db
+      REDIS_URL: redis://redis:6379
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    networks:
+      - wifi_network
+
+  frontend:
+    build: ./frontend
+    container_name: wifi_frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    environment:
+      REACT_APP_API_URL: http://localhost:5000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    networks:
+      - wifi_network
+
+volumes:
+  mysql_data:
+  redis_data:
+
+networks:
+  wifi_network:
+    driver: bridge
