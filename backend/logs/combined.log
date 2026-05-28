@@ -90,3 +90,30 @@
 {"level":"info","message":"Database connected successfully","timestamp":"2026-03-20T10:08:58.232Z"}
 {"level":"info","message":"Database connected successfully","timestamp":"2026-03-20T10:08:58.238Z"}
 {"level":"info","message":"Server running on port 5000","timestamp":"2026-03-20T10:08:59.196Z"}
+{"level":"error","message":"Unable to connect to the database: Unknown database 'wifi_selling_db'","name":"SequelizeConnectionError","original":{"code":"ER_BAD_DB_ERROR","errno":1049,"sqlMessage":"Unknown database 'wifi_selling_db'","sqlState":"42000"},"parent":{"code":"ER_BAD_DB_ERROR","errno":1049,"sqlMessage":"Unknown database 'wifi_selling_db'","sqlState":"42000"},"stack":"SequelizeConnectionError: Unknown database 'wifi_selling_db'\n    at ConnectionManager.connect (C:\\Users\\ENOTECH\\Documents\\GitHub\\Wifi-surf\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:102:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async ConnectionManager._connect (C:\\Users\\ENOTECH\\Documents\\GitHub\\Wifi-surf\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async C:\\Users\\ENOTECH\\Documents\\GitHub\\Wifi-surf\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-05-26T12:55:15.085Z"}
+{"level":"error","message":"Unable to connect to the database: Unknown database 'wifi_selling_db'","name":"SequelizeConnectionError","original":{"code":"ER_BAD_DB_ERROR","errno":1049,"sqlMessage":"Unknown database 'wifi_selling_db'","sqlState":"42000"},"parent":{"code":"ER_BAD_DB_ERROR","errno":1049,"sqlMessage":"Unknown database 'wifi_selling_db'","sqlState":"42000"},"stack":"SequelizeConnectionError: Unknown database 'wifi_selling_db'\n    at ConnectionManager.connect (C:\\Users\\ENOTECH\\Documents\\GitHub\\Wifi-surf\\backend\\node_modules\\sequelize\\lib\\dialects\\mysql\\connection-manager.js:102:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async ConnectionManager._connect (C:\\Users\\ENOTECH\\Documents\\GitHub\\Wifi-surf\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:222:24)\n    at async C:\\Users\\ENOTECH\\Documents\\GitHub\\Wifi-surf\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\connection-manager.js:174:32","timestamp":"2026-05-26T13:16:53.630Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T13:46:46.531Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T13:46:46.536Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-05-26T13:46:49.207Z"}
+{"level":"warn","message":"Failed login attempt for email: kayirangaenos1@gmail.com","timestamp":"2026-05-26T13:49:16.608Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:09:33.241Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:09:33.244Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-05-26T14:09:34.481Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:25:23.271Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:25:23.274Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:25:25.897Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:25:25.902Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-05-26T14:25:27.643Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T14:55:15.022Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T16:08:05.671Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T16:08:05.686Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-05-26T16:08:09.689Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T16:20:30.493Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T16:20:30.497Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T17:05:48.111Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T17:05:48.110Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T17:05:48.115Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-26T17:05:48.114Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-27T15:11:28.657Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-05-27T15:11:28.661Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-05-27T15:11:30.831Z"}
